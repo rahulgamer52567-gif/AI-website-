@@ -1,0 +1,6 @@
+{
+  "name": "OmniAI Studio - All-in-One AI Tools Hub",
+  "description": "Comprehensive AI suite featuring AI Writer, Image & Vision Analyzer, Code Generator & Debugger, Smart Chat, Text Summarizer, Prompt Optimizer, Multi-Language Translator, and Study Assistant powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
